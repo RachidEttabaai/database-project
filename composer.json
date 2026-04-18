@@ -11,7 +11,7 @@
     "require": {
         "yfwserver/xlsxreader": "^1.0",
         "aspera/xlsx-reader": "^0.7.7",
-        "phpunit/phpunit": "^9.0"
+        "phpunit/phpunit": "^12.5"
     },
     "autoload": {
         "psr-4": {
